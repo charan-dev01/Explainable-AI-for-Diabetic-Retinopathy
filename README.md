@@ -14,7 +14,36 @@ A demonstration of the project is available here:
 **https://youtu.be/-zfdNnzEZ3Q**
 
 ---
+## Contributors
 
+### Project Lead & Main Developer
+
+**[Charan](https://github.com/charan-dev01)** — `@charan-dev01`
+- Overall project development and technical leadership.
+- Full-stack development and MATLAB integration.
+- AI model integration and explainability (Grad-CAM).
+- Retinal analysis and screening pipeline implementation.
+- System integration and testing.
+
+### Development Support
+
+**Praneeth** — `@pranumish1410`
+- Dataset research and organization.
+
+**Rishu** — `@rraj172008`
+- Data visualization and result presentation.
+
+### Research & Documentation Support
+
+**Tahaseen** — `@taha1309`
+- Medical research and clinical information.
+
+**Sofia** — `@sshaik20-del`
+- Literature review and medical research.
+
+**Upanisha** — `@sunkaraupanisha`
+- Research documentation and presentation support.
+---
 ## What LUMORA VISION Does
 
 The current application is organized around a clinician-facing workflow:
